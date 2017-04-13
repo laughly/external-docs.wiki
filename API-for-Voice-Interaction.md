@@ -4,7 +4,8 @@
  - All subsequent requests should include the header "Authentication:`account_id`+`access_token`"
  
 ### Search for Content  
- - ##### `POST /api/search/top/artist`  
+ - ##### `POST /api/search/top/artist`
+        - Takes single param `query`
         {
            resultName: "Richard Pryor",
            resultType: "artist",
@@ -14,6 +15,7 @@
            tracks: [{id: id1, album: {id: "jvnj12rven1", name: "Live on the Sunset Strip"}, artist: {id: "fj39jfjsfj", name: "Richard Pryor"}, radio_only: true, ...}, {id: id2, radio_only: false, ...}, ...],
         }
 - ##### `POST /api/search/top/album`
+        - Takes single param `query`
         {
            resultName: "Live on the Sunset Strip",
            resultType: "album",
@@ -23,12 +25,14 @@
            tracks: [{id: id1, album: {id: "jvnj12rven1", name: "Live on the Sunset Strip"}, artist: {id: "fj39jfjsfj", name: "Richard Pryor"}, radio_only: true, ...}, {id: id2, radio_only: false, ...}, ...],
         }
 - ##### `POST /api/search/top/radio`
+        - Takes single param `query`
         {
            resultName: "Urban",
            resultType: "radio",
            resultID: "ifn8uhfshjd1",
         }
 - ##### `POST /api/search/top/any`
+    - Takes single param `query`
     - Response will looks like any one of the above.
 - If the search yielded no results, `resultID` will be the empty string.
 
