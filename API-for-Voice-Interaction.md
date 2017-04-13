@@ -5,7 +5,7 @@
  
 ### Search for Content  
  - ##### `POST /api/search/top/artist`
-        - Takes single param `query`
+      - Takes single param `query`
         {
            resultName: "Richard Pryor",
            resultType: "artist",
