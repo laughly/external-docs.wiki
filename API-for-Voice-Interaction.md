@@ -4,35 +4,38 @@
  - All subsequent requests should include the header "Authentication:`account_id`+`access_token`"
  
 ### Search for Content  
- - ##### `POST /api/search/top/artist`
-      - Takes single param `query`
-        {
-           resultName: "Richard Pryor",
-           resultType: "artist",
-           resultID: "fj39jfjsfj",
-           artistName: "Richard Pryor",
-           artistID: "fj39jfjsfj"
-           tracks: [{id: id1, album: {id: "jvnj12rven1", name: "Live on the Sunset Strip"}, artist: {id: "fj39jfjsfj", name: "Richard Pryor"}, radio_only: true, ...}, {id: id2, radio_only: false, ...}, ...],
-        }
-- ##### `POST /api/search/top/album`
-        - Takes single param `query`
-        {
-           resultName: "Live on the Sunset Strip",
-           resultType: "album",
-           resultID: "21j29d92jed",
-           artistName: "Richard Pryor",
-           artistID: "fj39jfjsfj"
-           tracks: [{id: id1, album: {id: "jvnj12rven1", name: "Live on the Sunset Strip"}, artist: {id: "fj39jfjsfj", name: "Richard Pryor"}, radio_only: true, ...}, {id: id2, radio_only: false, ...}, ...],
-        }
-- ##### `POST /api/search/top/radio`
-        - Takes single param `query`
-        {
-           resultName: "Urban",
-           resultType: "radio",
-           resultID: "ifn8uhfshjd1",
-        }
-- ##### `POST /api/search/top/any`
+ - ##### `POST /api/search/top/artist`  
     - Takes single param `query`
+    
+            {
+               resultName: "Richard Pryor",
+               resultType: "artist",
+               resultID: "fj39jfjsfj",
+               artistName: "Richard Pryor",
+               artistID: "fj39jfjsfj"
+               tracks: [{id: id1, album: {id: "jvnj12rven1", name: "Live on the Sunset Strip"}, artist: {id: "fj39jfjsfj", name: "Richard Pryor"}, radio_only: true, ...}, {id: id2, radio_only: false, ...}, ...],
+            }
+- ##### `POST /api/search/top/album`
+    - Takes single param `query`
+    
+            {
+               resultName: "Live on the Sunset Strip",
+               resultType: "album",
+               resultID: "21j29d92jed",
+               artistName: "Richard Pryor",
+               artistID: "fj39jfjsfj"
+               tracks: [{id: id1, album: {id: "jvnj12rven1", name: "Live on the Sunset Strip"}, artist: {id: "fj39jfjsfj", name: "Richard Pryor"}, radio_only: true, ...}, {id: id2, radio_only: false, ...}, ...],
+            }
+- ##### `POST /api/search/top/radio`
+    - Takes single param `query`
+    
+            {
+               resultName: "Urban",
+               resultType: "radio",
+               resultID: "ifn8uhfshjd1",
+            }
+- ##### `POST /api/search/top/any`
+    -  Takes single param `query`
     - Response will looks like any one of the above.
 - If the search yielded no results, `resultID` will be the empty string.
 
@@ -87,3 +90,5 @@
 - It takes query parameters `page` and `results_per_page`, which default to 0 and 15, respectively, i.e. the trendiest 15 tracks.
 - The next page of tracks that you get might contain ones you just recently played, since tracks will change their position in the trending rankings over time. Clients should remember what they have played recently and avoid replays.
 - In general, clients should think about maintaining a history of all the trending tracks they have played in the last week or month, and avoid replays even across sessions.
+
+    
