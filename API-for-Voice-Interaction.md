@@ -1,7 +1,7 @@
 ### Sign up / Log in  
  - Use `POST /auth/signup` and `POST /auth/signin`, described here: https://laughly-api.api-docs.io/v0.6/authentication-and-user-management
  - This results in an account_id and an access_token. The auth token only expires if unused for ~60 days straight.
- - All subsequent requests should include the header "Authentication:`account_id`+`access_token`"
+ - All subsequent requests should include the HTTP header "Authentication:`account_id`+`access_token`"
  
 ### Search for Content  
  - ##### `POST /api/search/top/artist`  
