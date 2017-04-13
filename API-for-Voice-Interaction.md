@@ -4,7 +4,7 @@
  - All subsequent requests should include the HTTP header "Authentication:`account_id`+`access_token`"
  
 ### Search for Content  
- - ##### `POST /api/search/top/artist`  
+ - ##### `GET /api/search/top/artist`  
     - Takes single param `query`
     
             {
@@ -15,7 +15,7 @@
                artistID: "fj39jfjsfj"
                tracks: [{id: id1, album: {id: "jvnj12rven1", name: "Live on the Sunset Strip"}, artist: {id: "fj39jfjsfj", name: "Richard Pryor"}, radio_only: true, ...}, {id: id2, radio_only: false, ...}, ...],
             }
-- ##### `POST /api/search/top/album`
+- ##### `GET /api/search/top/album`
     - Takes single param `query`
     
             {
@@ -26,7 +26,7 @@
                artistID: "fj39jfjsfj"
                tracks: [{id: id1, album: {id: "jvnj12rven1", name: "Live on the Sunset Strip"}, artist: {id: "fj39jfjsfj", name: "Richard Pryor"}, radio_only: true, ...}, {id: id2, radio_only: false, ...}, ...],
             }
-- ##### `POST /api/search/top/radio`
+- ##### `GET /api/search/top/radio`
     - Takes single param `query`
     
             {
@@ -34,7 +34,7 @@
                resultType: "radio",
                resultID: "ifn8uhfshjd1",
             }
-- ##### `POST /api/search/top/any`
+- ##### `GET /api/search/top/any`
     -  Takes single param `query`
     - Response will looks like any one of the above.
 - If the search yielded no results, `resultID` will be the empty string.
@@ -58,7 +58,7 @@
 ##### Radio
 
 - If the search result has `result_type: radio`, play the radio by hitting the following endpoint over and over with the radio ID. The responses to these requests will include a `stream_url` for streaming, plus some metadata about the track.
-   ###### `POST /api/discovery-playlist/:id/random_track`
+   ###### `GET /api/discovery-playlist/:id/random_track`
       {
         id: "91h3fdj3jdid2j",
         name: "Prison",
