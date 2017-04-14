@@ -84,4 +84,4 @@
 - This is just a radio station. The ID is `the_universe`.
 
 ### Trending
-- This is just a radio station. The id is TO BE DETERMINED.
+- This is just a radio station. The ID is TO BE DETERMINED.
