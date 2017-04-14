@@ -75,7 +75,7 @@ Questions or comments can be directed to [eric@laughradio.com](mailto:eric@laugh
    - `result_data` will contain a full-fledged content object, not a stub.
    - If a search yielded no results, the `result_id` will be the empty string.
 
-## Data Formats
+## Response Formats
 ### Sign-in Response
 ### Signed-cookies Response
 ### Full Cache
