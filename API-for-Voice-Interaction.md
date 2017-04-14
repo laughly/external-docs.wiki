@@ -42,6 +42,7 @@
 
 ### Play content
 ##### On-demand
+- This applies to resultType `artist` and reusltType `album`.
 - The search result field `tracks` may be undefined, an empty array, or populated.
   -  Even if populated, some or all of the tracks might be `radio_only`; **these tracks must be ignored**.
 - If search result includes an array of tracks, play them in order (again, **skipping any with `radio_only: true`**).
@@ -55,7 +56,8 @@
 
 
 - User can skip these tracks without limit. User can also navigate back to previous tracks. And he/she can seek around within any of these tracks.
-- When you have reached the end of the tracks array, you can switch to radio mode, using the `artistID` as the radio id. Use the `artistName` to announce the switch to user. "That concludes the album. Now here's <artist name> radio to keep the laughs coming." (See below on how to play radio.) Once the user is in radio-mode, he/she cannot go back to previous tracks, nor can they seek within a track, and they are limited in how often they can skip a track.
+- When you have reached the end of the tracks array, you can switch to radio mode, using the `artistID` as the radio id. Use the `artistName` to announce the switch to user. "That concludes the album. Now here's [artist name] radio to keep the laughs coming." (See below on how to play radio.) Once the user is in radio-mode, he/she cannot go back to previous tracks, nor can they seek within a track, and they are limited in how often they can skip a track.
+- If the `tracks` array is undefined or contains only radio-only tracks, let the user know before launching him or her into the artist's radio.
 
 ##### Radio
 
