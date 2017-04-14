@@ -1,7 +1,8 @@
 ### Sign up / Log in  
  - Use `POST /auth/signup` and `POST /auth/signin`, described here: https://laughly-api.api-docs.io/v0.6/authentication-and-user-management
  - This results in an account_id and an access_token. The auth token only expires if unused for ~60 days straight.
- - All subsequent requests should include the HTTP header "Authentication:`account_id`+`access_token`"
+ - If the access_token expires, use `/auth/signin` again to obtain a new one.
+ - All subsequent API requests should include the HTTP header "Authentication:`account_id`+`access_token`"
  
 ### Search for Content  
  - ##### `GET /api/search/top/artist`  
@@ -45,7 +46,7 @@
   -  Even if populated, some or all of the tracks might be `radio_only`; **these tracks must be ignored**.
 - If search result includes an array of tracks, play them in order (again, **skipping any with `radio_only: true`**).
 - To play a track, get the streaming URL at time of playback with:
-     ###### `POST /stream/track/:track_id`
+     ###### `GET /stream/track/:track_id`
       {
         id: "jf31jd9f",
         public_url: "https://c21ijdijf2ijf.cloudfront.net/sjgij1i3fj92jd",
