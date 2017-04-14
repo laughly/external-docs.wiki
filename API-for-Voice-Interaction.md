@@ -84,10 +84,4 @@
 - This is just a radio station. The ID is `the_universe`.
 
 ### Trending
-- To get currently trending tracks, use:
-    ##### `GET /api/trending/track`
-             [ {id: "track1", name: "Prison", artist: { id: "2jiejd2f", name: "Richard Pryor" }, album: { id: "f1j9ejdjf", name: "Live on the sunset strip" }, {id: "track2", ...} ...] 
-- It takes query parameters `page` and `results_per_page`, which default to 0 and 15, respectively, i.e. the trendiest 15 tracks.
-- Subsequent pages of tracks that you get may contain tracks that you just recently played, since tracks will change their position in the trending rankings over time. Clients should remember what they have played recently and avoid replays.
-- In general, clients should think about maintaining a history of all the trending tracks they have played in the last week or month, and avoid replays even across sessions.
-- Alternatively, we might just make a trending radio.
+- This is just a radio station. The id is TO BE DETERMINED.
