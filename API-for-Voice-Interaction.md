@@ -31,7 +31,7 @@
     - Takes single param `query`
     
             {
-               resultName: "Urban",
+               resultName: "Classic",
                resultType: "radio",
                resultID: "ifn8uhfshjd1",
             }
