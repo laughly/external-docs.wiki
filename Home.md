@@ -1,1 +1,1 @@
-Welcome to the external-docs wiki!
+Use the menu at right to browse our external-facing documents.
