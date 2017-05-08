@@ -26,21 +26,24 @@ Questions or comments can be directed to [eric@laughradio.com](mailto:eric@laugh
    - `GET /api/album/:album_id` => album object
       - Includes the album's tracks.
    - `GET /api/track/:track_id` => track object
-      - Use query param `stream_url=true` if you can't use signed cookies and need a signed streaming URL.
-      - Note: You cannot play tracks marked `radio_only: true` directly.
    - Use `GET /api/cache` to download JSON of our entire inventory (<10 megabytes) Use query param `last_updated` with the milliseconds since the UNIX epoch to get JSON of new & updated items since the client's previous query.
 
 ### Trending & New Releases
    - `GET /api/trending/artists` => array of artist stubs
    - `GET /api/trending/albums` => array of album stubs
    - `GET /api/trending/tracks` => array of track stubs
+   - `GET /api/trending/radios` => array of radio stubs
+      - Gets a listing of all our radios. Genre radios will be marked with `is_genre: true`.
    - `GET /api/latest/albums` => array of album stubs
    - These endpoints are paginated. Use query params `page` and `results_per_page` as needed.
    - The results will contain merely stubs. Use the endpoints in the `Content Metadata` section to get more information.
 
+### On-Demand Streaming
+
+      - Use query param `stream_url=true` if you can't use signed cookies and need a signed streaming URL.
+      - Note: You cannot play tracks marked `radio_only: true` with this endpoint.
+
 ### Radios
-   - `GET /api/radio` => radio object
-      - Gets a listing of all our radios. Genre radios will be marked with `is_genre: true`.
    - `GET /api/radio/:radio_id/next-track` => track object
       - Gets the next track for radio `:radio_id`.
       - Use query param `stream_url=true` if you can't use signed cookies and need a signed streaming URL.
