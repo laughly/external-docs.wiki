@@ -12,7 +12,7 @@
                result_name: "Richard Pryor",
                result_type: "artist",
                result_id: "fj39jfjsfj",
-               result_data: <artist object, which includes `tracks` array>
+               result_data: <artist object>
             }
 
 - ##### `GET /api/search/top/album`
@@ -22,7 +22,7 @@
                result_name: "Live on the Sunset Strip",
                result_type: "album",
                result_id: "21j29d92jed",
-               result_data: <album object, which includes `tracks` array>
+               result_data: <album object>
             }
 
 - ##### `GET /api/search/top/radio`
@@ -32,7 +32,7 @@
                result_name: "Classic",
                result_type: "radio",
                result_id: "ifn8uhfshjd1",
-               result_data: <radio object (has no array of tracks)>
+               result_data: <radio object>
             }
 
 - ##### `GET /api/search/top/any`
@@ -43,6 +43,11 @@
 ### Play content
 ##### On-demand
 - This applies to result_type `artist` and result_type `album`.
+- Get artist tracks with  
+    `GET /artist/:artist_id/tracks`
+- Get album tracks with  
+    `GET /album/:album_id/tracks`
+
 - The search result field `tracks` may be undefined, an empty array, or populated.
   -  Even if populated, some or all of the tracks might be `radio_only`; **these tracks must be ignored**.
 - If search result includes an array of tracks, play them in order (again, **skipping any with `radio_only: true`**).
