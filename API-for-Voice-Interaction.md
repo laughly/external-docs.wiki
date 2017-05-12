@@ -82,14 +82,9 @@
 - The radio may run out of tracks, in which case the server will respond with **HTTP status code 451**
     - At this point, you could switch the user to Popular, Trending, "My Station", or "Surprise Me" (see below).
 
-### Popular
-- This is just a radio station. The ID is `F8gJpDmNol`.
-
-### Trending
-- This is just a radio station. The ID is TO BE DETERMINED.
-    
-### "My Station" (personalized user radio)
-- This is just a radio station. The ID is `me`.
-
-### "Surprise Me"
-- This is just a radio station. The ID is `the_universe`.
+- Special radios:
+      - Popular (id=`F8gJpDmNol`)
+      - Trending (id=`trending`)
+      - My Radio (id=`me`)
+      - Surprise Me (id=`the_universe`)
+      - Artist radios: For any artist, you can use his/her ID as a radio ID.
