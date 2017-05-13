@@ -54,12 +54,15 @@
 - The search result field `tracks` may be undefined, an empty array, or populated.
   -  Even if populated, some or all of the tracks might be `radio_only`; **these tracks must be ignored**.
 - If search result includes an array of tracks, play them in order (again, **skipping any with `radio_only: true`**).
-- To play a track, get the streaming URL at the time of playback with:
-     ###### `GET /stream/track/:track_id`
+- To play a track, get the streaming URL **at the time of playback** with:
+     ###### `GET /api/stream/:track_id`
       {
-        id: "jf31jd9f",
-        public_url: "https://c21ijdijf2ijf.cloudfront.net/sjgij1i3fj92jd", // this is the streaming url
-        info: {...} // this is a Track object
+        id: "1hf8h2rd2",
+        name: "Fire",
+        stream_url: "https://c21ijdijf2ijf.cloudfront.net/fjij1d8wdhf912je",
+        artist: { id: "2jiejd2f", name: "Richard Pryor" },
+        album: { id: "f1j9ejdjf", name: "Live on the sunset strip" },
+        ...
       }
 
 
