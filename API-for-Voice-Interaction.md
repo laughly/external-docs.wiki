@@ -58,8 +58,8 @@
      ###### `GET /api/stream/:track_id`
       {
         id: "1hf8h2rd2",
-        name: "Fire",
-        stream_url: "https://c21ijdijf2ijf.cloudfront.net/fjij1d8wdhf912je",
+        name: "Prison",
+        stream_url: "https://c21ijdijf2ijf.cloudfront.net/oihawognaoinawofhawoudncnwd",
         artist: { id: "2jiejd2f", name: "Richard Pryor" },
         album: { id: "f1j9ejdjf", name: "Live on the sunset strip" },
         ...
@@ -75,12 +75,12 @@
 - If the search result has `result_type: radio`, play the radio by hitting the following endpoint over and over with the radio ID. The responses to these requests will include a `stream_url` for streaming, plus some metadata about the track.
    ###### `GET /api/discovery-playlist/:radio_id/random_track`
       {
-        id: "1hf8h2rd2",
-        name: "Prison",
-        stream_url: "https://c21ijdijf2ijf.cloudfront.net/fjij1d8wdhf912je",
+        id: "ojfwajgawnwif",
+        name: "Intro",
+        stream_url: "https://c21ijdijf2ijf.cloudfront.net/aouwhgoawhdiawjoghawiudjoawivhwriocn",
         next_skip: "2011-08-30T13:22:53.108Z",
-        artist: { id: "2jiejd2f", name: "Richard Pryor" },
-        album: { id: "f1j9ejdjf", name: "Live on the sunset strip" },
+        artist: { id: "faiwhghawdf", name: "Eddie Murphy" },
+        album: { id: "iawhhagdnvw", name: "Comedian" },
         ...
       }
 - The user is not allowed to go back to previous track or seek within a track.
