@@ -13,8 +13,8 @@ The API server is located at [laughly.herokuapp.com](laughly.herokuapp.com).
 
 ### Sign-Up / Sign-In
   - `POST /auth/signup`
-    - Required parameters: `email`, `password` (must be at least 6 chars), `gender` ('m' or 'f'), `birthday` ('1996')
-    - ```curl -XPOST https://laughly.herokuapp.com/auth/signup -d 'email=eric@gmail.com&password=pass1923&gender=m&birthday=1996'```
+    - Required parameters: `email`, `password` (must be at least 6 chars), `gender` ('m' or 'f'), `birthday` (e.g. '1996')
+    - Example: ```curl -XPOST https://laughly.herokuapp.com/auth/signup -d 'email=eric@gmail.com&password=pass1923&gender=m&birthday=1996'```
   - `POST /auth/signin`
     - Parameters: `email`, `password`
   - This will result in an account ID and an access token. The token only expires if unused for ~60 days straight.
