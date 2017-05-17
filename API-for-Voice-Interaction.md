@@ -1,5 +1,5 @@
-### Sign up / Sign in
-[See here](https://github.com/laughly/external-docs/wiki/API-Guide#sign-up--sign-in)
+### Sign up / Sign in  
+See the instructions [here.](https://github.com/laughly/external-docs/wiki/API-Guide#sign-up--sign-in)
  
 ### Search for Content  
  - ##### `GET /api/search/top/artist`  
