@@ -1,11 +1,5 @@
-### Sign up / Log in
-  - `POST /auth/signup`
-    - Parameters: `email`, `password`, `first_name`, `last_name`, `gender`, `birthday`
-  - `POST /auth/signin`
-    - Parameters: `email`, `password`
-  - This will result in an account ID and an access token. The token only expires if unused for ~60 days straight.
-  - If the client's token expires, use `POST /auth/signin` again to obtain a new one.
-  - All subsequent API requests should include the header `Authorization: account_id+access_token` (a literal '+' character between them).
+### Sign up / Sign in
+[See here](https://github.com/laughly/external-docs/wiki/API-Guide#sign-up--sign-in)
  
 ### Search for Content  
  - ##### `GET /api/search/top/artist`  
