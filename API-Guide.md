@@ -9,10 +9,12 @@ The API server is located at [laughly.herokuapp.com](laughly.herokuapp.com).
 ### General Rules
   - Unique users need to be signed into Laughly with unique accounts. Don't use one Laughly account for everyone on your service. You will be rate-limited, and radios won't function properly.
   - Content (artists, albums, and tracks) marked with `radio_only: true` cannot be played on-demand. You can choose to not display these to the user at all, or you can display them and offer to launch the associated artist radio when the user tries to select them (see Radio section below).
+  - All POST request data should be URL-encoded
 
 ### Sign-Up / Sign-In
   - `POST /auth/signup`
-    - Parameters: `email`, `password`, `first_name`, `last_name`, `gender`, `birthday`
+    - Required parameters: `email`, `password` (must be at least 6 chars), `gender` ('m' or 'f'), `birthday` ('1996')
+    - ```curl -XPOST https://laughly.herokuapp.com/auth/signup -d 'email=eric@gmail.com&password=pass1923&gender=m&birthday=1996'```
   - `POST /auth/signin`
     - Parameters: `email`, `password`
   - This will result in an account ID and an access token. The token only expires if unused for ~60 days straight.
